@@ -8,3 +8,4 @@ Vous pouvez retrouver toutes les liens des informations ci-dessous.
 
 ### Liens
 * [Sprint rétrospective 1](https://github.com/Pedroletti-Michael/TPI-Gestion-de-stock/wiki/Sprint-Retrospective-1)
+* [Sprint rétrospective 2](https://github.com/Pedroletti-Michael/TPI-Gestion-de-stock/wiki/Sprint-Retrospective-2)
